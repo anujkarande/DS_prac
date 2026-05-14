@@ -1,0 +1,40 @@
+Compile BullyProcess and RingProcess
+For Bully run 5 terminals ->
+java BullyProcess 0
+java BullyProcess 1
+java BullyProcess 2
+java BullyProcess 3
+java BullyProcess 4
+
+For Ring run 3 terminals ->
+java RingProcess 1 6001 6002
+java RingProcess 2 6002 6003
+java RingProcess 3 6003 6001
+
+📘 Practical 6: Bully & Ring Election Algorithm
+⚙️ Installation
+sudo apt update
+sudo apt install default-jdk
+▶️ Compilation
+javac BullyProcess.java RingProcess.java
+▶️ Bully Algorithm Execution
+
+Open 5 terminals and run:
+
+java BullyProcess 0
+java BullyProcess 1
+java BullyProcess 2
+java BullyProcess 3
+java BullyProcess 4
+▶️ Ring Algorithm Execution
+
+Open 3 terminals and run:
+
+java RingProcess 1 6001 6002
+java RingProcess 2 6002 6003
+java RingProcess 3 6003 6001
+⚠️ Notes
+Run all processes in separate terminals
+Ensure ports are free
+Bully uses 5 processes
+Ring uses 3 processes

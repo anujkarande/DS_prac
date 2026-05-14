@@ -1,0 +1,9 @@
+first of all - rm -rf CalculatorApp *.class
+
+In cmd put -> idlj -fall Calculator.idl
+Compile all java files -> javac CalculatorApp/*.java *.java
+		
+new terminal - tnameserv -ORBInitialPort 1050 &
+
+new terminal - java Server -ORBInitialPort 1050 - 
+new terminal - java Client -ORBInitialPort 1050 - ORBInitialHost localhost

@@ -1,0 +1,36 @@
+Compile -> gcc -fopenmp sum.c -o sum
+Run as -> sum
+optional -> set OMP_NUM_THREADS=4
+            sum
+
+⚙️ Installation Steps
+1. Update system packages
+sudo apt update
+2. Install GCC compiler
+sudo apt install gcc
+
+     
+▶️ Compilation
+
+Compile the program using GCC with OpenMP support:
+
+gcc -fopenmp sum.c -o sum
+▶️ Execution
+
+Run the program:
+
+./sum
+
+⚙️ Optional: Set Number of Threads
+
+To control number of threads:
+
+export OMP_NUM_THREADS=4
+./sum
+📊 Sample Output
+Thread 0 partial sum = 3
+Thread 1 partial sum = 7
+Thread 2 partial sum = 11
+Thread 3 partial sum = 15
+Final Total Sum = 36
+

@@ -1,0 +1,36 @@
+Compile Server and Client
+run Server
+Run Client in three different terminals
+
+📘 Practical-4: Berkeley Time Synchronization (Java)
+▶️ Execution Steps
+🔹 Step 1: Open terminal and go to project folder
+cd ~/DS_Practical/practical3
+🔹 Step 2: Compile the programs
+javac Server.java Client.java
+🔹 Step 3: Run the Server
+java Server
+
+👉 Output:
+
+Server started... Waiting for clients...
+🔹 Step 4: Open 3 new terminals and run Client in each
+java Client
+
+👉 Run this command in 3 different terminals
+
+🔹 Step 5: Observe Output
+Server will:
+Accept 3 clients
+Receive their time
+Calculate average time
+Send adjustment
+Each Client will:
+Display local time
+Receive adjustment
+Display synchronized time
+⚠️ Notes
+Always run Server first
+Run exactly 3 clients
+Use same port (5000) in all files
+Each client must run in a separate terminal

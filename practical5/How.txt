@@ -1,0 +1,31 @@
+Compile Process.java
+Open 3 terminals ->
+java Process 1 5001 5002
+java Process 2 5002 5003
+java Process 3 5003 5001
+
+📘 Practical-5: Token Ring Algorithm (Java)
+▶️ Execution Steps
+🔹 Step 1: Open terminal and go to project folder
+cd ~/DS_Practical/practical3
+🔹 Step 2: Compile the program
+javac Process.java
+🔹 Step 3: Open 3 terminals and run processes
+
+👉 Run each command in a separate terminal:
+
+java Process 1 5001 5002
+java Process 2 5002 5003
+java Process 3 5003 5001
+🔹 Step 4: Observe Output
+Process 1 starts the token
+Token is passed in ring order
+Each process:
+Receives token
+Enters critical section
+Exits and passes token
+⚠️ Notes
+Run all 3 processes in separate terminals
+Ensure ports (5001, 5002, 5003) are free
+Process 1 starts the token automatically
+Output runs continuously (infinite loop)
